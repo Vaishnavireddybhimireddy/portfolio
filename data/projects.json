@@ -2,19 +2,21 @@
   "projects": [
     {
       "title": "Solar Connect",
-      "description": "Platform promoting solar energy adoption through reliable information and service provider connections.",
-      "status": "In Progress"
+      "description": "A project focused on connecting users with solar-energy information and resources. The project has been completed.",
+      "status": "Completed",
+      "category": "Web Project"
     },
     {
-      "title": "Community-Centric Job Search and Recruitment System",
-      "description": "A platform connecting job seekers and employers within communities.",
-      "status": "Completed"
+      "title": "PrepHub",
+      "description": "A placement-preparation platform designed to bring learning and practice resources together for students preparing for recruitment.",
+      "status": "Completed",
+      "category": "Web Project"
     },
     {
-      "title": "Crop Suggestion System",
-      "description": "Predictive application recommending crops based on soil and environmental conditions.",
-      "role": "Frontend Developer",
-      "status": "Completed"
+      "title": "Wheat Disease Detection",
+      "description": "An ongoing project exploring the detection of wheat diseases from plant images using an image-based approach.",
+      "status": "Ongoing",
+      "category": "AI / Machine Learning"
     }
   ]
 }

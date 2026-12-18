@@ -3,137 +3,126 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b1220">
-  <meta name="description" content="Portfolio of Vaishnavi Reddy Bhimireddy — Computer Science undergraduate interested in software development, AI and web technologies.">
-  <title>Vaishnavi Reddy Bhimireddy | Software Developer Portfolio</title>
+  <meta name="theme-color" content="#101326">
+  <meta name="description" content="Portfolio of Bhimireddy Vaishnavi Reddy, Computer Science Engineering student.">
+  <title>Vaishnavi Reddy | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
-  <script src="js/main.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <nav class="navbar container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Vaishnavi home"><span class="brand-mark">V</span><span>Vaishnavi<span class="brand-dot">.</span></span></a>
-      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
-      <ul class="nav-links" id="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#certifications">Certifications</a></li>
-        <li><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home"><span class="brand-mark">V</span><span>Vaishnavi<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="hero-grid" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span> COMPUTER SCIENCE UNDERGRADUATE</p>
-          <h1>Hi, I'm <span>Vaishnavi</span><br>Bhimireddy<span class="hero-period">.</span></h1>
+    <section class="hero section" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE ENGINEERING STUDENT</p>
+          <h1>Hi, I'm <span class="gradient-text">Vaishnavi Reddy.</span></h1>
           <h2>Building thoughtful digital experiences through code.</h2>
-          <p class="hero-description">I’m a Computer Science student interested in software development, AI and web technologies. I enjoy learning new tools and turning ideas into practical solutions.</p>
+          <p class="hero-description">I am a Computer Science undergraduate interested in software development, AI and web technologies. I enjoy learning by building practical projects and solving problems.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
-            <a class="button button-ghost" href="mailto:vaishnavibhimireddy15@gmail.com">Get in touch</a>
+            <a class="button button-outline" href="#contact">Get in touch</a>
           </div>
-          <div class="hero-socials" aria-label="Social profiles">
-            <a href="https://github.com/Vaishnavireddybhimireddy" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub <span>↗</span></a>
-            <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">LeetCode <span>↗</span></a>
-            <a href="mailto:vaishnavibhimireddy15@gmail.com" aria-label="Email">Email <span>↗</span></a>
+          <div class="hero-socials">
+            <a href="https://github.com/Vaishnavireddybhimireddy" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="https://leetcode.com/" target="_blank" rel="noreferrer">LeetCode ↗</a>
+            <a href="mailto:vaishnavibhimireddy15@gmail.com">Email ↗</a>
           </div>
         </div>
-        <aside class="hero-card" aria-label="Introduction card">
-          <div class="card-orbit orbit-one"></div><div class="card-orbit orbit-two"></div>
-          <div class="monogram">V<span>R</span></div>
-          <div class="hero-card-bottom">
-            <span class="availability-dot"></span>
-            <span>Curious mind. Consistent learner.</span>
-          </div>
-        </aside>
+        <div class="hero-art reveal" aria-label="Decorative initials graphic">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="initial-card"><span class="initial-small">PORTFOLIO / 2026</span><strong>VR</strong><span class="initial-caption">LEARN · BUILD · GROW</span></div>
+          <div class="float-chip chip-top">✦ Curious mind</div><div class="float-chip chip-bottom">⌘ Developer in progress</div>
+        </div>
       </div>
-      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
     </section>
 
-    <section class="section container" id="about">
-      <div class="section-heading"><p class="section-kicker">01 / ABOUT</p><h2>A little about <span>me</span></h2></div>
-      <div class="about-layout">
-        <p class="about-lead">I’m a motivated Computer Science undergraduate with a foundation in Artificial Intelligence, Machine Learning and Web Development.</p>
-        <div class="about-detail">
-          <p>Through academic projects, I have explored data-driven applications and user-focused interfaces. I’m keen to strengthen my engineering fundamentals, collaborate with others and build useful technology that solves real-world problems.</p>
-          <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
+    <section class="section section-soft" id="about">
+      <div class="container narrow reveal">
+        <p class="section-kicker">01 / ABOUT</p><h2 class="section-title">A little about <span class="gradient-text">me</span></h2>
+        <p class="section-lead">Motivated Computer Science undergraduate with a foundation in programming, web development and AI/ML concepts. I am building my skills through coursework, coding practice and hands-on projects, with a focus on creating useful, user-friendly solutions.</p>
+        <div class="about-facts">
+          <div><span class="fact-icon">⌘</span><strong>Problem solving</strong><small>Learning through practice</small></div>
+          <div><span class="fact-icon">✧</span><strong>Continuous learning</strong><small>Exploring new technologies</small></div>
+          <div><span class="fact-icon">◎</span><strong>Project driven</strong><small>Turning ideas into builds</small></div>
         </div>
       </div>
     </section>
 
-    <section class="section section-muted" id="skills">
+    <section class="section" id="skills">
       <div class="container">
-        <div class="section-heading"><p class="section-kicker">02 / TOOLKIT</p><h2>Skills & <span>technologies</span></h2><p class="section-intro">The tools and technologies I’m learning and working with.</p></div>
+        <p class="section-kicker">02 / TOOLKIT</p><h2 class="section-title">Skills & <span class="gradient-text">technologies</span></h2>
+        <p class="section-subtitle">Technologies and tools I have been learning and using.</p>
         <div class="skills-grid">
-          <article class="skill-card"><span class="skill-number">01</span><h3>Programming</h3><p>Java · C · Python</p></article>
-          <article class="skill-card"><span class="skill-number">02</span><h3>Frontend</h3><p>HTML · CSS · JavaScript</p></article>
-          <article class="skill-card"><span class="skill-number">03</span><h3>Backend</h3><p>Node.js</p></article>
-          <article class="skill-card"><span class="skill-number">04</span><h3>Databases</h3><p>MySQL · MongoDB</p></article>
-          <article class="skill-card"><span class="skill-number">05</span><h3>Developer tools</h3><p>GitHub · VS Code</p></article>
-          <article class="skill-card"><span class="skill-number">06</span><h3>Core strengths</h3><p>Problem solving · Communication · Leadership · Time management</p></article>
+          <article class="skill-card reveal"><span class="skill-icon">01</span><h3>Programming</h3><div class="tags"><span>Java</span><span>C</span><span>Python</span></div></article>
+          <article class="skill-card reveal"><span class="skill-icon">02</span><h3>Frontend</h3><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+          <article class="skill-card reveal"><span class="skill-icon">03</span><h3>Backend & Data</h3><div class="tags"><span>Node.js</span><span>MySQL</span><span>MongoDB</span></div></article>
+          <article class="skill-card reveal"><span class="skill-icon">04</span><h3>Tools & Strengths</h3><div class="tags"><span>GitHub</span><span>VS Code</span><span>Problem solving</span><span>Communication</span></div></article>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="projects">
-      <div class="section-heading"><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects I've <span>worked on</span></h2><p class="section-intro">A selection of academic and personal projects.</p></div>
-      <div id="projects-container" class="projects-grid" aria-live="polite"><p class="loading-state">Loading projects…</p></div>
+    <section class="section section-soft" id="projects">
+      <div class="container">
+        <p class="section-kicker">03 / SELECTED WORK</p><h2 class="section-title">Projects I've <span class="gradient-text">worked on</span></h2>
+        <p class="section-subtitle">A selection of academic and personal projects, with their current progress.</p>
+        <div class="projects-grid" id="projects-container" aria-live="polite">
+          <p class="loading">Loading projects…</p>
+        </div>
+      </div>
     </section>
 
-    <section class="section section-muted" id="education">
+    <section class="section" id="education">
       <div class="container">
-        <div class="section-heading"><p class="section-kicker">04 / EDUCATION</p><h2>My academic <span>journey</span></h2></div>
+        <p class="section-kicker">04 / JOURNEY</p><h2 class="section-title">Education</h2>
         <div class="timeline">
-          <article class="timeline-item"><span class="timeline-date">2023 — 2027</span><div><h3>B.Tech in Computer Science Engineering</h3><p>VVIT</p></div></article>
-          <article class="timeline-item"><span class="timeline-date">2021 — 2023</span><div><h3>Intermediate</h3><p>Narayana College</p></div></article>
-          <article class="timeline-item"><span class="timeline-date">2020 — 2021</span><div><h3>SSC</h3><p>Vijnana Vihara EM High School</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-date">2023 — 2027</span><div><h3>B.Tech · Computer Science Engineering</h3><p>Vasireddy Venkatadri Institute of Technology (VVIT)</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-date">2021 — 2023</span><div><h3>Intermediate</h3><p>Narayana College</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-date">2020 — 2021</span><div><h3>SSC</h3><p>Vijnana Vihara EM High School</p></div></article>
         </div>
       </div>
     </section>
 
-    <section class="section container" id="certifications">
-      <div class="section-heading"><p class="section-kicker">05 / CONTINUOUS LEARNING</p><h2>Certifications & <span>learning</span></h2></div>
-      <div class="cert-grid">
-        <article class="cert-item"><span>✳</span><p>NPTEL — Java</p></article>
-        <article class="cert-item"><span>✳</span><p>AWS Cloud Computing Fundamentals</p></article>
-        <article class="cert-item"><span>✳</span><p>Generative AI by Google</p></article>
-        <article class="cert-item"><span>✳</span><p>CodeChef — Java Certification</p></article>
-        <article class="cert-item"><span>✳</span><p>CodeChef — Learn Math Problems</p></article>
-      </div>
-    </section>
-
-    <section class="section section-muted" id="achievements">
+    <section class="section section-soft" id="certifications">
       <div class="container">
-        <div class="section-heading"><p class="section-kicker">06 / HIGHLIGHTS</p><h2>Achievements & <span>experience</span></h2></div>
-        <div class="achievement-panel">
-          <div class="achievement-icon">✦</div>
-          <div><h3>National Level Hackathon Participant</h3><p>Participated in a national-level hackathon and worked on <strong>PRATYAKSHA</strong>, an AI-powered emergency dispatch system.</p></div>
+        <p class="section-kicker">05 / LEARNING</p><h2 class="section-title">Certifications & <span class="gradient-text">achievements</span></h2>
+        <div class="two-column">
+          <div class="info-panel reveal"><h3>Certifications</h3><ul class="clean-list"><li>NPTEL Java</li><li>AWS Cloud Computing Fundamentals</li><li>Generative AI by Google</li><li>CodeChef Java Certification</li><li>CodeChef Learn Math Problems</li></ul></div>
+          <div class="info-panel reveal"><h3>Achievements</h3><ul class="clean-list"><li>National Level Hackathon Participant</li><li>Worked on PRATYAKSHA — an AI-powered emergency dispatch system</li></ul></div>
         </div>
       </div>
     </section>
 
-    <section class="contact-section" id="contact">
-      <div class="container contact-inner">
-        <div><p class="section-kicker">07 / CONTACT</p><h2>Have a project or opportunity<br>in <span>mind?</span></h2><p class="contact-copy">I’d be happy to connect, discuss ideas and explore opportunities to learn and contribute.</p></div>
-        <div class="contact-actions">
-          <a class="button button-primary" href="mailto:vaishnavibhimireddy15@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/Vaishnavireddybhimireddy" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub profile <span>↗</span></a>
-          <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" class="contact-link">LeetCode profile <span>↗</span></a>
-          <a href="https://www.linkedin.com/in/vaishnavi-reddy-bhimireddy-aa46072b9/" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn profile <span>↗</span></a>
+    <section class="section contact-section" id="contact">
+      <div class="container contact-card reveal">
+        <p class="section-kicker">06 / CONTACT</p><h2>Let's create something <span class="gradient-text">meaningful.</span></h2>
+        <p>Have an opportunity, idea or question? I'd be happy to connect.</p>
+        <a class="button button-primary" href="mailto:vaishnavibhimireddy15@gmail.com">Say hello ↗</a>
+        <div class="contact-links">
+          <a href="mailto:vaishnavibhimireddy15@gmail.com">Email</a>
+          <a href="https://github.com/Vaishnavireddybhimireddy" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://leetcode.com/" target="_blank" rel="noreferrer">LeetCode</a>
+          <a href="https://www.linkedin.com/in/vaishnavi-reddy-bhimireddy-aa46072b9/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">V</span><span>Vaishnavi<span class="brand-dot">.</span></span></a><p>Designed & built with care · © <span id="year"></span> Vaishnavi Reddy Bhimireddy</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+  <footer class="footer"><div class="container"><span>© 2026 Bhimireddy Vaishnavi Reddy. All rights reserved.</span><a href="#home">Back to top ↑</a></div></footer>
+  <script src="js/main.js"></script>
 </body>
 </html>
