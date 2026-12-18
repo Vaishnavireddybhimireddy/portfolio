@@ -149,8 +149,8 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **Bhimireddy Vaishnavi Reddy**
 - Email: vaishnavibhimireddy15@gmail.com
-- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/your-linkedin-profile)
-- GitHub: [Your GitHub](https://github.com/your-github-profile)
+- LinkedIn: [Your LinkedIn](https://www.linkedin.com/in/vaishnavi-reddy-bhimireddy-aa46072b9/)
+- GitHub: [Your GitHub](https://github.com/Vaishnavireddybhimireddy)
 
 ---
 

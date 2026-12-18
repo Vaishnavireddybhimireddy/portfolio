@@ -1,124 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BHIMIREDDY VAISHNAVI REDDY - Portfolio</title>
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Portfolio of Vaishnavi Reddy Bhimireddy — Computer Science undergraduate interested in software development, AI and web technologies.">
+  <title>Vaishnavi Reddy Bhimireddy | Software Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-    <!-- Header Component -->
-    <header>
-        <nav class="navbar">
-            <div class="logo">
-                <a href="#hero">Bhimireddy Vaishnavi Reddy</a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#about">About Me</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#achievements">Achievements</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Vaishnavi home"><span class="brand-mark">V</span><span>Vaishnavi<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero">
-        <div class="hero-content">
-            <h1>Bhimireddy Vaishnavi Reddy</h1>
-            <h2>Computer Science Student | AI & Web Development Enthusiast</h2>
-            <p>"Passionate about building technology solutions that solve real-world problems."</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn">View Projects</a>
-                <a href="#contact" class="btn">Contact Me</a>
-            </div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> COMPUTER SCIENCE UNDERGRADUATE</p>
+          <h1>Hi, I'm <span>Vaishnavi</span><br>Bhimireddy<span class="hero-period">.</span></h1>
+          <h2>Building thoughtful digital experiences through code.</h2>
+          <p class="hero-description">I’m a Computer Science student interested in software development, AI and web technologies. I enjoy learning new tools and turning ideas into practical solutions.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="mailto:vaishnavibhimireddy15@gmail.com">Get in touch</a>
+          </div>
+          <div class="hero-socials" aria-label="Social profiles">
+            <a href="https://github.com/Vaishnavireddybhimireddy" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub <span>↗</span></a>
+            <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">LeetCode <span>↗</span></a>
+            <a href="mailto:vaishnavibhimireddy15@gmail.com" aria-label="Email">Email <span>↗</span></a>
+          </div>
         </div>
+        <aside class="hero-card" aria-label="Introduction card">
+          <div class="card-orbit orbit-one"></div><div class="card-orbit orbit-two"></div>
+          <div class="monogram">V<span>R</span></div>
+          <div class="hero-card-bottom">
+            <span class="availability-dot"></span>
+            <span>Curious mind. Consistent learner.</span>
+          </div>
+        </aside>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
     </section>
 
-    <!-- About Me Section -->
-    <section id="about" class="about-section">
-        <h2>About Me</h2>
-        <p>Motivated Computer Science undergraduate with a basic foundation in Artificial Intelligence, Machine Learning, and Web Development. Experienced in building data-driven applications and user-focused interfaces through academic projects.</p>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills-section">
-        <h2>Skills</h2>
-        <ul class="skills-list">
-            <li><strong>Programming:</strong> Java, C, Python</li>
-            <li><strong>Web Technologies:</strong> HTML, CSS, JavaScript</li>
-            <li><strong>Backend:</strong> Node.js</li>
-            <li><strong>Databases:</strong> MySQL, MongoDB</li>
-            <li><strong>Tools:</strong> GitHub, VS Code</li>
-            <li><strong>Soft Skills:</strong> Leadership, Problem Solving, Communication, Time Management</li>
-        </ul>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section">
-        <h2>Projects</h2>
-        <div id="projects-container">
-            <!-- Projects will be loaded here dynamically -->
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="section-kicker">01 / ABOUT</p><h2>A little about <span>me</span></h2></div>
+      <div class="about-layout">
+        <p class="about-lead">I’m a motivated Computer Science undergraduate with a foundation in Artificial Intelligence, Machine Learning and Web Development.</p>
+        <div class="about-detail">
+          <p>Through academic projects, I have explored data-driven applications and user-focused interfaces. I’m keen to strengthen my engineering fundamentals, collaborate with others and build useful technology that solves real-world problems.</p>
+          <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
         </div>
+      </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="education-section">
-        <h2>Education</h2>
-        <ul>
-            <li>
-                <strong>B.Tech in Computer Science Engineering</strong> - VVIT (2023–2027)
-            </li>
-            <li>
-                <strong>Intermediate</strong> - Narayana College (2021–2023)
-            </li>
-            <li>
-                <strong>SSC</strong> - Vijnana Vihara EM High School (2020–2021)
-            </li>
-        </ul>
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="section-kicker">02 / TOOLKIT</p><h2>Skills & <span>technologies</span></h2><p class="section-intro">The tools and technologies I’m learning and working with.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><h3>Programming</h3><p>Java · C · Python</p></article>
+          <article class="skill-card"><span class="skill-number">02</span><h3>Frontend</h3><p>HTML · CSS · JavaScript</p></article>
+          <article class="skill-card"><span class="skill-number">03</span><h3>Backend</h3><p>Node.js</p></article>
+          <article class="skill-card"><span class="skill-number">04</span><h3>Databases</h3><p>MySQL · MongoDB</p></article>
+          <article class="skill-card"><span class="skill-number">05</span><h3>Developer tools</h3><p>GitHub · VS Code</p></article>
+          <article class="skill-card"><span class="skill-number">06</span><h3>Core strengths</h3><p>Problem solving · Communication · Leadership · Time management</p></article>
+        </div>
+      </div>
     </section>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="certifications-section">
-        <h2>Certifications</h2>
-        <ul>
-            <li>NPTEL Java</li>
-            <li>AWS Cloud Computing Fundamentals</li>
-            <li>Generative AI by Google</li>
-            <li>CodeChef Java Certification</li>
-            <li>CodeChef Learn Math Problems</li>
-        </ul>
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects I've <span>worked on</span></h2><p class="section-intro">A selection of academic and personal projects.</p></div>
+      <div id="projects-container" class="projects-grid" aria-live="polite"><p class="loading-state">Loading projects…</p></div>
     </section>
 
-    <!-- Achievements Section -->
-    <section id="achievements" class="achievements-section">
-        <h2>Achievements</h2>
-        <ul>
-            <li>National Level Hackathon Participant</li>
-            <li>Worked on "PRATYAKSHA" – AI-powered emergency dispatch system</li>
-        </ul>
+    <section class="section section-muted" id="education">
+      <div class="container">
+        <div class="section-heading"><p class="section-kicker">04 / EDUCATION</p><h2>My academic <span>journey</span></h2></div>
+        <div class="timeline">
+          <article class="timeline-item"><span class="timeline-date">2023 — 2027</span><div><h3>B.Tech in Computer Science Engineering</h3><p>VVIT</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">2021 — 2023</span><div><h3>Intermediate</h3><p>Narayana College</p></div></article>
+          <article class="timeline-item"><span class="timeline-date">2020 — 2021</span><div><h3>SSC</h3><p>Vijnana Vihara EM High School</p></div></article>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <h2>Contact Me</h2>
-        <p>If you would like to get in touch, feel free to reach out through any of the following methods:</p>
-        <ul class="contact-links">
-            <li>Email: <a href="mailto:vaishnavibhimireddy15@gmail.com">vaishnavibhimireddy15@gmail.com</a></li>
-            <li><a href="https://www.linkedin.com/in/vaishnavi-reddy-bhimireddy-aa46072b9/" target="_blank">LinkedIn Profile</a></li>
-            <li><a href="https://github.com/Vaishnavireddybhimireddy" target="_blank">GitHub Profile</a></li>
-            <li><a href="https://www.codechef.com/users/your-codechef-profile" target="_blank">CodeChef Profile</a></li>
-        </ul>
+    <section class="section container" id="certifications">
+      <div class="section-heading"><p class="section-kicker">05 / CONTINUOUS LEARNING</p><h2>Certifications & <span>learning</span></h2></div>
+      <div class="cert-grid">
+        <article class="cert-item"><span>✳</span><p>NPTEL — Java</p></article>
+        <article class="cert-item"><span>✳</span><p>AWS Cloud Computing Fundamentals</p></article>
+        <article class="cert-item"><span>✳</span><p>Generative AI by Google</p></article>
+        <article class="cert-item"><span>✳</span><p>CodeChef — Java Certification</p></article>
+        <article class="cert-item"><span>✳</span><p>CodeChef — Learn Math Problems</p></article>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2024 Bhimireddy Vaishnavi Reddy. All rights reserved.</p>
-    </footer>
+    <section class="section section-muted" id="achievements">
+      <div class="container">
+        <div class="section-heading"><p class="section-kicker">06 / HIGHLIGHTS</p><h2>Achievements & <span>experience</span></h2></div>
+        <div class="achievement-panel">
+          <div class="achievement-icon">✦</div>
+          <div><h3>National Level Hackathon Participant</h3><p>Participated in a national-level hackathon and worked on <strong>PRATYAKSHA</strong>, an AI-powered emergency dispatch system.</p></div>
+        </div>
+      </div>
+    </section>
 
-    <script src="js/main.js"></script>
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><p class="section-kicker">07 / CONTACT</p><h2>Have a project or opportunity<br>in <span>mind?</span></h2><p class="contact-copy">I’d be happy to connect, discuss ideas and explore opportunities to learn and contribute.</p></div>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:vaishnavibhimireddy15@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Vaishnavireddybhimireddy" target="_blank" rel="noopener noreferrer" class="contact-link">GitHub profile <span>↗</span></a>
+          <a href="https://leetcode.com/" target="_blank" rel="noopener noreferrer" class="contact-link">LeetCode profile <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/vaishnavi-reddy-bhimireddy-aa46072b9/" target="_blank" rel="noopener noreferrer" class="contact-link">LinkedIn profile <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">V</span><span>Vaishnavi<span class="brand-dot">.</span></span></a><p>Designed & built with care · © <span id="year"></span> Vaishnavi Reddy Bhimireddy</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
 </body>
 </html>

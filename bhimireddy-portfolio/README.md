@@ -46,6 +46,6 @@ This portfolio is designed to present my work and skills in a clean, modern, and
 
 ## Contact
 
-For inquiries or collaborations, feel free to reach out via email at [bhimireddyvaishnavireddy@gmail.com](mailto:bhimireddyvaishnavireddy@gmail.com) or connect with me on LinkedIn and GitHub.
+For inquiries or collaborations, feel free to reach out via email at [vaishnavibhimireddy15@gmail.com](mailto:vaishnavibhimireddy15@gmail.com) or connect with me on LinkedIn and GitHub.
 
 Thank you for visiting my portfolio!

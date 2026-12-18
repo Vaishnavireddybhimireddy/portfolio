@@ -1,91 +1,107 @@
-// Bhimireddy Vaishnavi Reddy's Portfolio Website
+// Portfolio interactions and project rendering
+const EMAIL = "vaishnavibhimireddy15@gmail.com";
 
-// Smooth scrolling for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
+function setupNavigation() {
+  const toggle = document.querySelector(".menu-toggle");
+  const links = document.querySelector(".nav-links");
+  if (!toggle || !links) return;
+
+  toggle.addEventListener("click", () => {
+    const isOpen = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+    toggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+  });
+
+  links.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      links.classList.remove("open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "Open navigation");
     });
-});
+  });
+}
 
-// Function to load project data from JSON file
+function createProjectCard(project, index) {
+  const card = document.createElement("article");
+  card.className = "project-card reveal";
+
+  const top = document.createElement("div");
+  top.className = "project-top";
+
+  const symbol = document.createElement("span");
+  symbol.className = "project-symbol";
+  symbol.setAttribute("aria-hidden", "true");
+  symbol.textContent = ["⌘", "◈", "✳", "⌁"][index % 4];
+
+  const status = document.createElement("span");
+  status.className = "project-status";
+  status.textContent = project.status || "Project";
+
+  const title = document.createElement("h3");
+  title.textContent = project.title || "Untitled project";
+
+  const description = document.createElement("p");
+  description.textContent = project.description || "";
+
+  top.append(symbol, status);
+  card.append(top, title, description);
+
+  if (project.role) {
+    const role = document.createElement("p");
+    role.className = "project-role";
+    role.textContent = `Contribution: ${project.role}`;
+    card.append(role);
+  }
+  return card;
+}
+
 async function loadProjects() {
-    try {
-        const response = await fetch('./data/projects.json');
-        if (!response.ok) {
-            throw new Error('Failed to load projects');
-        }
-        const data = await response.json();
-        displayProjects(data.projects);
-    } catch (error) {
-        console.error('Error loading projects:', error);
-        // Fallback projects display
-        displayFallbackProjects();
+  const container = document.getElementById("projects-container");
+  if (!container) return;
+
+  try {
+    const response = await fetch("./data/projects.json");
+    if (!response.ok) throw new Error("Projects data could not be loaded.");
+    const data = await response.json();
+    const projects = Array.isArray(data.projects) ? data.projects : [];
+    container.replaceChildren();
+
+    if (!projects.length) {
+      container.textContent = "Projects will be added here soon.";
+      return;
     }
+    projects.forEach((project, index) => container.append(createProjectCard(project, index)));
+    observeReveals();
+  } catch (error) {
+    console.error(error);
+    container.textContent = "Projects are temporarily unavailable. Please try again later.";
+  }
 }
 
-// Function to display projects on the page
-function displayProjects(projects) {
-    const projectsContainer = document.getElementById('projects-container');
-    projectsContainer.innerHTML = ''; // Clear existing content
-    
-    projects.forEach(project => {
-        const projectElement = document.createElement('div');
-        projectElement.classList.add('project');
-        
-        let statusClass = `status-${project.status.toLowerCase().replace(' ', '-')}`;
-        
-        projectElement.innerHTML = `
-            <h3>${project.title}</h3>
-            <p>${project.description}</p>
-            <p><strong>Status:</strong> <span class="${statusClass}">${project.status}</span></p>
-            ${project.role ? `<p><strong>Role:</strong> ${project.role}</p>` : ''}
-        `;
-        projectsContainer.appendChild(projectElement);
+function observeReveals() {
+  const elements = document.querySelectorAll(".section-heading, .about-lead, .about-detail, .skill-card, .timeline-item, .cert-item, .achievement-panel, .project-card");
+  if (!("IntersectionObserver" in window)) {
+    elements.forEach((element) => element.classList.add("is-visible"));
+    return;
+  }
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        currentObserver.unobserve(entry.target);
+      }
     });
+  }, { threshold: 0.12 });
+  elements.forEach((element) => {
+    element.classList.add("reveal");
+    observer.observe(element);
+  });
 }
 
-// Fallback projects if JSON fails to load
-function displayFallbackProjects() {
-    const fallbackProjects = [
-        {
-            title: "Solar Connect",
-            description: "Platform promoting solar energy adoption through reliable information and service provider connections.",
-            status: "In Progress"
-        },
-        {
-            title: "Community-Centric Job Search and Recruitment System",
-            description: "A platform connecting job seekers and employers within communities.",
-            status: "Completed"
-        },
-        {
-            title: "Crop Suggestion System",
-            description: "Predictive application recommending crops based on soil and environmental conditions.",
-            role: "Frontend Developer",
-            status: "Completed"
-        }
-    ];
-    displayProjects(fallbackProjects);
-}
-
-// Mobile menu toggle
-document.addEventListener('DOMContentLoaded', () => {
-    loadProjects();
-    
-    // Add mobile menu functionality if needed
-    const navLinks = document.querySelector('.nav-links');
-    if (navLinks) {
-        // Close menu after clicking a link
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.style.display = 'flex';
-            });
-        });
-    }
+document.addEventListener("DOMContentLoaded", () => {
+  setupNavigation();
+  loadProjects();
+  observeReveals();
+  const year = document.getElementById("year");
+  if (year) year.textContent = new Date().getFullYear();
 });
