@@ -35,7 +35,13 @@ document.addEventListener("DOMContentLoaded", () => {
           </div>
           <h3>${project.title}</h3>
           <p>${project.description}</p>
-          <div class="project-footer">${project.category || "Project"}</div>
+          <div class="project-footer">
+            <span>${project.category || "Project"}</span>
+            <span class="project-links">
+              ${project.github ? `<a href="${project.github}" target="_blank" rel="noreferrer">GitHub ↗</a>` : ""}
+              ${project.demo ? `<a href="${project.demo}" target="_blank" rel="noreferrer">Live demo ↗</a>` : ""}
+            </span>
+          </div>
         `;
         projectContainer.appendChild(card);
       });

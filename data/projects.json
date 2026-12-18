@@ -2,21 +2,25 @@
   "projects": [
     {
       "title": "Solar Connect",
-      "description": "A project focused on connecting users with solar-energy information and resources. The project has been completed.",
+      "description": "A solar-energy project focused on connecting users with information and resources related to solar solutions. This project is completed.",
       "status": "Completed",
-      "category": "Web Project"
+      "category": "Web Application",
+      "github": "https://github.com/Vaishnavireddybhimireddy"
     },
     {
       "title": "PrepHub",
-      "description": "A placement-preparation platform designed to bring learning and practice resources together for students preparing for recruitment.",
+      "description": "A placement-preparation platform for engineering and computer science students. It brings together subject-wise learning resources, practice questions, mock tests, company recruitment patterns, bookmarks and progress tracking. The application uses a serverless AWS architecture with Amazon S3, Cognito, API Gateway, Lambda and DynamoDB, with Gemini-powered answer explanations.",
       "status": "Completed",
-      "category": "Web Project"
+      "category": "Full-stack \u00b7 AWS Serverless",
+      "github": "https://github.com/Vaishnavireddybhimireddy/Prep_Hub",
+      "demo": "http://preparation-hub.s3-website-us-east-1.amazonaws.com/dashboard.html"
     },
     {
       "title": "Wheat Disease Detection",
-      "description": "An ongoing project exploring the detection of wheat diseases from plant images using an image-based approach.",
+      "description": "An ongoing deep-learning project for wheat leaf disease classification across nine classes and diseased-region segmentation. The research pipeline includes dataset inspection, duplicate detection, group-aware train/validation/test splitting, image preprocessing, model experiments, evaluation and an interactive workbench. Segmentation supervision and validation are still in progress.",
       "status": "Ongoing",
-      "category": "AI / Machine Learning"
+      "category": "AI / Deep Learning \u00b7 Python \u00b7 PyTorch",
+      "github": "https://github.com/Vaishnavireddybhimireddy/MAJOR_PROJECT"
     }
   ]
 }

@@ -25,3 +25,10 @@ Upload the **contents of this folder** to the root of the existing `portfolio` r
 - LinkedIn: https://www.linkedin.com/in/vaishnavi-reddy-bhimireddy-aa46072b9/
 
 Review project descriptions and links before publishing to ensure they accurately reflect your work.
+
+## Featured projects
+- **Solar Connect** — completed solar-energy project.
+- **PrepHub** — placement preparation platform with subject resources, mock tests, bookmarks and progress tracking; uses AWS serverless services and Gemini-powered explanations. [Repository](https://github.com/Vaishnavireddybhimireddy/Prep_Hub)
+- **Wheat Disease Detection** — ongoing deep-learning research for 9-class wheat disease classification and diseased-region segmentation. [Repository](https://github.com/Vaishnavireddybhimireddy/MAJOR_PROJECT)
+
+The project cards are populated from `data/projects.json`. Edit that file to update descriptions, statuses, or links.
